@@ -1,27 +1,26 @@
-
 {
   "schemaVersion": 1,
   "updatedAt": "2026-12-13T00:00:00Z",
   "models": [
     {
-      "id": "gemma-example",
-      "name": "Gemma Example",
-      "description": "A compact model for offline English learning.",
-      "publisher": "Example Publisher",
+      "id": "gemma-4-e2b-it",
+      "name": "Gemma 4 E2B",
+      "description": "Lightweight multimodal open model from Google DeepMind supporting text, image, and audio inputs with tool calling and reasoning.",
+      "publisher": "Google",
       "version": "1.0",
       "format": "litertlm",
-      "downloadUrl": "https://example.com/models/model.litertlm",
-      "fileName": "model.litertlm",
-      "fileSizeBytes": 1500000000,
-      "sha256": "REPLACE_WITH_REAL_SHA256",
-      "license": "SEE_MODEL_LICENSE",
+      "downloadUrl": "https://huggingface.co/litert-community/gemma-4-E2B-it-litert-lm/resolve/main/gemma-4-E2B-it.litertlm",
+      "fileName": "gemma-4-E2B-it.litertlm",
+      "fileSizeBytes": 2588147712,
+      "sha256": "181938105e0eefd105961417e8da75903eacda102c4fce9ce90f50b97139a63c",
+      "license": "Apache-2.0",
       "minAndroidApi": 26,
       "minimumRamMb": 4096,
       "recommendedRamMb": 6144,
-      "minimumFreeStorageMb": 2000,
+      "minimumFreeStorageMb": 2800,
       "supportedAbis": ["arm64-v8a"],
-      "contextLength": 2048,
-      "tags": ["english-learning", "general"]
+      "contextLength": 32768,
+      "tags": ["multimodal", "general", "tool-use", "reasoning"]
     }
   ]
 }
