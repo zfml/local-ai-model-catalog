@@ -29,7 +29,7 @@
       "publisher": "Hugging Face",
       "version": "1.0",
       "format": "litertlm",
-      "downloadUrl": "https://huggingface.co",
+      "downloadUrl": "https://huggingface.co/litert-community/SmolVLM2-500M/resolve/main/SmolVLM2-500M.litertlm",
       "fileName": "SmolVLM2-500M.litertlm",
       "fileSizeBytes": 363085824,
       "sha256": "REPLACE_WITH_FULL_SHA256_STARTING_WITH_7b432bbc",
