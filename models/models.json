@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T00:00:00Z",
+  "updatedAt": "2026-12-16T00:00:00Z",
   "models": [
     {
       "id": "gemma-4-e2b-it",
@@ -21,6 +21,26 @@
       "supportedAbis": ["arm64-v8a"],
       "contextLength": 32768,
       "tags": ["multimodal", "general", "tool-use", "reasoning"]
+    },
+    {
+      "id": "smolvlm2-500m",
+      "name": "SmolVLM2 500M",
+      "description": "Compact on-device vision-language model from Hugging Face supporting text and single-image visual question answering.",
+      "publisher": "Hugging Face",
+      "version": "1.0",
+      "format": "litertlm",
+      "downloadUrl": "https://huggingface.co",
+      "fileName": "SmolVLM2-500M.litertlm",
+      "fileSizeBytes": 363085824,
+      "sha256": "REPLACE_WITH_FULL_SHA256_STARTING_WITH_7b432bbc",
+      "license": "Apache-2.0",
+      "minAndroidApi": 26,
+      "minimumRamMb": 2048,
+      "recommendedRamMb": 3072,
+      "minimumFreeStorageMb": 500,
+      "supportedAbis": ["arm64-v8a"],
+      "contextLength": 2048,
+      "tags": ["multimodal", "vision", "lightweight"]
     }
   ]
 }
